@@ -1,0 +1,14 @@
+# Data & Logs
+data/
+profiler_logs/
+wandb/
+checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.DS_Store
+
+# Environnement
+venv/
+.env

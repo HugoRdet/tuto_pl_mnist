@@ -1,0 +1,13 @@
+name: venv
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pytorch
+  - torchvision
+  - lightning
+  - torchmetrics
+  - wandb
+  - matplotlib
+  - pipy
+  
